@@ -18,7 +18,7 @@ Open-source developer from Egypt, studying at EJ KOSEN.
 
 I build small AI models and tools that people can run on modest hardware. I care about clear documentation, simple setups, and work that is useful to others.
 
-- **Current focus:** [Oniq](https://huggingface.co/Asaadzx/Oniq-Home_V1) (local AI for phones), [ATOM-SLM](https://github.com/asaadzx/Atom_Slm) (a 135M math language model), and my Pip-Boy homelab (NixOS)
+- **Current focus:** [ATOM-SLM](https://github.com/asaadzx/Atom_Slm) (a 135M math language model), my Pip-Boy homelab (NixOS), and getting more into research and math
 - **Also me:** interested in scientific breakthroughs, *Pantheon* (the series and its ideas about intelligence and identity), Japanese culture and music, and learning German
 - **Studying:** EJ KOSEN
 
