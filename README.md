@@ -2,19 +2,21 @@
 
 # Hi, I'm Asaad Zein <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Open-source+developer+from+Egypt;Building+small+AI+models+and+practical+tools;Local+AI+on+modest+hardware+%E2%80%94+Oniq+%7C+ATOM-SLM)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Small+AI+models.+Practical+tools.;Built+to+run+on+modest+hardware.;Oniq+%E2%80%94+local+AI+for+phones;ATOM-SLM+%E2%80%94+a+135M+math+model)](https://git.io/typing-svg)
 
-Open-source developer from Egypt building small AI models and practical tools.
+**Small AI models. Practical tools. Built for modest hardware.**
+
+Open-source developer from Egypt.
 
 [Portfolio](https://asaadzx.is-a.dev) · [Hugging Face](https://huggingface.co/Asaadzx) · [LinkedIn](https://www.linkedin.com/in/asaad-zx/) · [X](https://x.com/Asaad123TY) · [Email](mailto:asaad.work2010@gmail.com)
 
 </div>
 
-### About
+### At a glance
 
-- I build small AI models and tools that are practical and reproducible.
-- Current focus: **Oniq** (local AI for phones) and **ATOM-SLM** (small math language models).
-- I care about clear docs, simple setups, and projects that run on modest hardware.
+- **Focus:** small/local AI models and tools people can actually run
+- **Flagship work:** [Oniq](https://huggingface.co/spaces/Asaadzx/Oniq-Go-V1) (local AI for phones) · [ATOM-SLM](https://github.com/asaadzx/Atom_Slm) (135M math SLM)
+- **On Hugging Face:** 4 models, including [atom-slm-math-135m](https://huggingface.co/Asaadzx/atom-slm-math-135m) and [geospatial_Gemma3-4B](https://huggingface.co/Asaadzx/geospatial_Gemma3-4B)
 
 ### What I'm working on
 
