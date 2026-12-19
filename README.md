@@ -1,30 +1,34 @@
 <div align="center">
 
-# Hi, I'm Asaad Zein <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Small+AI+models.+Practical+tools.;Built+to+run+on+modest+hardware.;Oniq+%E2%80%94+local+AI+for+phones;ATOM-SLM+%E2%80%94+a+135M+math+model)](https://git.io/typing-svg)
+# Asaad Zein
 
 **Small AI models. Practical tools. Built for modest hardware.**
 
-Open-source developer from Egypt.
+Open-source developer from Egypt, studying at EJ KOSEN.
 
 [Portfolio](https://asaadzx.is-a.dev) · [Hugging Face](https://huggingface.co/Asaadzx) · [LinkedIn](https://www.linkedin.com/in/asaad-zx/) · [X](https://x.com/Asaad123TY) · [Email](mailto:asaad.work2010@gmail.com)
 
+<a href="https://buymeacoffee.com/asaadzx"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+
+<img src="./assets/ascii-art.svg" alt="Two hands reaching toward each other, ASCII art" width="620" />
+
 </div>
 
-### At a glance
+## About
 
-- **Focus:** small/local AI models and tools people can actually run
-- **Flagship work:** [Oniq](https://huggingface.co/spaces/Asaadzx/Oniq-Go-V1) (local AI for phones) · [ATOM-SLM](https://github.com/asaadzx/Atom_Slm) (135M math SLM)
-- **On Hugging Face:** 4 models, including [atom-slm-math-135m](https://huggingface.co/Asaadzx/atom-slm-math-135m) and [geospatial_Gemma3-4B](https://huggingface.co/Asaadzx/geospatial_Gemma3-4B)
+I build small AI models and tools that people can run on modest hardware. I care about clear documentation, simple setups, and work that is useful to others.
 
-### What I'm working on
+- **Current focus:** [Oniq](https://huggingface.co/spaces/Asaadzx/Oniq-Go-V1) (local AI for phones) and [ATOM-SLM](https://github.com/asaadzx/Atom_Slm) (a 135M math language model)
+- **Also me:** interested in scientific breakthroughs, *Pantheon* (the series and its ideas about intelligence and identity), Japanese culture and music, and learning German
+- **Studying:** EJ KOSEN
+
+## What I'm working on
 
 - **Oniq** — local AI for phones: [Oniq-Go-V1 (HF Space)](https://huggingface.co/spaces/Asaadzx/Oniq-Go-V1) · [Oniq-Home_V1 (model)](https://huggingface.co/Asaadzx/Oniq-Home_V1)
 - **ATOM-SLM** — a ~135M math SLM with an SFT/eval pipeline: [Atom_Slm](https://github.com/asaadzx/Atom_Slm) · [atom-slm-math-135m (HF)](https://huggingface.co/Asaadzx/atom-slm-math-135m)
 - Small, reproducible AI/ML projects with clear write-ups.
 
-### Featured projects
+## Featured projects
 
 | Project | What it does | Tech |
 |---|---|---|
@@ -35,7 +39,14 @@ Open-source developer from Egypt.
 | [marsgo](https://github.com/asaadzx/marsgo) | Suit-aware Mars EVA route planner for Jezero Crater using NASA data layers. | Python, Streamlit, NumPy |
 | [BaklavaShell](https://github.com/asaadzx/BaklavaShell) | Small, Lua-extensible shell with a single static binary. | Go, Lua |
 
-### Tech I use most
+## GitHub stats
+
+<div align="center">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=asaadzx&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asaadzx&layout=compact&hide_border=true&theme=transparent&langs_count=8" />
+</div>
+
+## Tech I use most
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -48,12 +59,13 @@ Open-source developer from Egypt.
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-### Reach me
+## Reach me
 
 - Email: [asaad.work2010@gmail.com](mailto:asaad.work2010@gmail.com)
 - LinkedIn: [asaad-zx](https://www.linkedin.com/in/asaad-zx/)
 - X: [@Asaad123TY](https://x.com/Asaad123TY)
 - Portfolio: [asaadzx.is-a.dev](https://asaadzx.is-a.dev)
+- Buy Me a Coffee: [buymeacoffee.com/asaadzx](https://buymeacoffee.com/asaadzx)
 
 ---
 <sub>TODO (for Asaad): confirm the Oniq GitHub repo name if one exists (currently linked to Hugging Face), and confirm whether to pin `Data-Wizards-Backend` as a 6th repo.</sub>
