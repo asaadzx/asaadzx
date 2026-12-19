@@ -22,13 +22,7 @@ I build small AI models and tools that people can run on modest hardware. I care
 - **Also me:** interested in scientific breakthroughs, *Pantheon* (the series and its ideas about intelligence and identity), Japanese culture and music, and learning German
 - **Studying:** EJ KOSEN
 
-## What I'm working on
-
-- **Oniq** — local AI for phones: [Oniq-Home_V1 (model)](https://huggingface.co/Asaadzx/Oniq-Home_V1) · [Oniq-Go-V1 (HF Space)](https://huggingface.co/spaces/Asaadzx/Oniq-Go-V1)
-- **ATOM-SLM** — a ~135M math SLM with an SFT/eval pipeline: [Atom_Slm](https://github.com/asaadzx/Atom_Slm) · [atom-slm-math-135m (HF)](https://huggingface.co/Asaadzx/atom-slm-math-135m)
-- **Pip-Boy** — my NixOS homelab setup for learning, self-hosting, and experimenting.
-
-## Featured projects
+## Cool projects
 
 | Project | What it does | Tech |
 |---|---|---|
